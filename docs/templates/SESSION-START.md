@@ -23,6 +23,24 @@ Propón objetivo, alcance, fuera de alcance, decisiones abiertas, tareas verific
 No modifiques archivos todavía.
 ```
 
+## Documentar requerimientos en borrador
+
+```text
+Estamos en PLAN mode. Tengo un backlog de requerimientos en borrador que puede tocar varios repositorios.
+Lee AGENTS.md, docs/README.md, docs/PROJECT_CONTEXT.md, docs/ROADMAP.md y el backlog o notas que indique.
+No implementes nada ni modifiques archivos todavía.
+
+1. Clasifica cada requerimiento por repositorio, dominio, tipo, urgencia, sensibilidad y dependencias.
+2. Propón un slug primario y, si hace falta, slugs secundarios por repositorio. Solo el primario queda
+   activo con HANDOFF; los demás se capturan como dependencias o en un REQUIREMENTS.md del slug primario.
+3. Para cada slug, define objetivo, alcance, fuera de alcance, tareas verificables, criterios de
+   aceptación, riesgos y puertas de aprobación.
+4. Detecta decisiones con más de un camino y pregúntalas con question, una por decisión.
+5. Si autorizo escribir, crea solo PLAN.md, HANDOFF.md y los documentos del slug que correspondan; no
+   toques datos sensibles, repos públicos, remotos ni publiques nada.
+6. Registra en el HANDOFF la siguiente acción única y el orden entre repositorios.
+```
+
 ## Implementar una unidad
 
 ```text
