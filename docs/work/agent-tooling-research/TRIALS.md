@@ -1,0 +1,93 @@
+# TRIALS — protocolo de prueba
+
+> **No se ejecutó ningún trial.** Este documento define cómo probar sin contaminar el entorno, sin
+> filtrar datos y con criterios de éxito/rollback. Se completa con resultados reales en una sesión
+> posterior, con aprobación explícita.
+
+## Reglas
+
+- Carpeta o repo aislado; nunca dentro de `guia-laboral`, `planning` o un repo de trabajo.
+- Datos sintéticos, públicos o anonimizados; nada de EVA, CV real, banco o clientes.
+- Cuentas secundarias y permisos mínimos; no usar la cuenta principal de LinkedIn, GitHub o banco.
+- Secretos en variables de entorno o gestor; nunca en el repo ni en capturas.
+- Presupuesto de tiempo y tokens declarado antes de empezar.
+- Rollback definido: desinstalar, borrar carpeta, revocar token, restaurar config.
+- Registrar resultado real, no lo que se esperaba.
+
+## Trial 0 — baseline
+
+Antes de probar una herramienta, medir el flujo actual:
+
+| Métrica | Cómo se mide |
+|---|---|
+| Tiempo | Minutos de reloj para completar la tarea |
+| Pasos manuales | Número de acciones humanas |
+| Calidad | Rúbrica simple: 1–5 |
+| Costo | Tokens o dinero, si aplica |
+| Frustración | Nota 1–5 y causa |
+
+## Plantilla de trial
+
+```text
+Herramienta:
+Versión:
+Fecha:
+Responsable:
+Objetivo del trial:
+Datos usados (sintéticos/públicos):
+Entorno (SO, carpeta, runtime):
+Presupuesto (tiempo/tokens):
+Criterios de éxito:
+Criterios de fracaso:
+Rollback:
+Resultado:
+Evidencia (comando, salida, enlace):
+Decisión: adoptar / repetir / descartar / diferir
+```
+
+## Trials propuestos
+
+| # | Herramienta | Tarea | Éxito | Riesgo controlado |
+|---|---|---|---|---|
+| 1 | OfficeCLI | Crear y editar un Excel sintético; renderizar a HTML/PNG | Documento correcto y reproducible | Copia local; sin datos reales |
+| 2 | career-ops | Evaluar 3 ofertas con CV sintético | Reporte útil, sin datos reales | Carpeta aislada; sin Job Harbor |
+| 3 | Agent Reach | Leer 3 fuentes públicas | Contenido correcto y trazable | Cuenta secundaria; solo lectura |
+| 4 | AI Website Cloner | Clonar un sitio propio | App corre y se entiende | Sitio propio; no publicar |
+| 5 | Strix | Escanear una app local | Hallazgos válidos y reproducibles | Autorización escrita; local |
+| 6 | Paperclip | Evaluar instalación y un agente | Flujo entendido | Diferir hasta tener volumen |
+| 7 | Hypit | Evaluar dependencias y licencia | Decisión documentada | Diferir; no es core |
+
+## Integración con OpenCode
+
+| Vía | Prueba mínima | Criterio |
+|---|---|---|
+| Skill | Copiar `SKILL.md` a `.opencode/skills/<id>/` en un proyecto de prueba | OpenCode lo lista y lo carga |
+| `.agents/skills` | Instalar el skill en `.agents/skills/` | OpenCode lo descubre sin config extra |
+| MCP local | `opencode mcp add <nombre> -- <comando>` | `opencode mcp list` muestra connected |
+| CLI | Ejecutar el binario desde el shell | Salida parseable y errores claros |
+| Plugin | Solo si existe API de plugin | No forzar; documentar si no aplica |
+
+Referencias: https://opencode.ai/docs/skills y https://opencode.ai/docs/mcp-servers.
+
+## Checklist de seguridad
+
+- [ ] La herramienta no pide credenciales de la cuenta principal.
+- [ ] No se copian sesiones del navegador sin cuenta secundaria.
+- [ ] Los datos son sintéticos, públicos o autorizados.
+- [ ] No se escanean sistemas de terceros sin autorización escrita.
+- [ ] No se publican clones de sitios de terceros.
+- [ ] Los secretos están en variables de entorno.
+- [ ] El trial se puede desinstalar y borrar por completo.
+- [ ] El resultado no se commitea con rutas locales, tokens ni capturas sensibles.
+
+## Registro de decisiones
+
+| Fecha | Herramienta | Resultado | Decisión | Evidencia |
+|---|---|---|---|---|
+|  |  |  |  |  |
+
+## Pendiente
+
+- Aprobación de la lista de trials y del presupuesto.
+- Ejecución del primer trial aislado.
+- Extracción de la guía durable al cerrar el slug.
