@@ -44,7 +44,7 @@ compatibilidad con OpenCode. No se instala ni se prueba nada en esta fase. Ver `
 | tablas Markdown | Revisadas en los documentos del slug |
 | build/pruebas principales | No ejecutado: cambio documental |
 | verificaciones adicionales | Sin claves, rutas locales ni datos personales |
-| `git diff --check` | Pendiente al cierre del commit |
+| `git diff --check` | OK en los archivos nuevos; sin errores |
 
 **No verificado:** instalación real, comportamiento en Windows, consumo de tokens, licencia de Hypit
 en detalle, calidad de resultados y compatibilidad exacta de cada skill con la versión local de
