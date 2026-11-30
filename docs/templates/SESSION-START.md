@@ -31,6 +31,16 @@ Antes de empezar, lee el plan y el handoff. Al terminar, ejecuta la verificació
 handoff y no publiques sin autorización.
 ```
 
+## Trabajo puntual sin slug
+
+```text
+Estamos en BUILD mode. Este encargo no necesita `docs/work/<SLUG>/`: es un cambio acotado de
+documentación o configuración. Lee `AGENTS.md`, `docs/README.md` y los archivos afectados; revisa
+`git status` y la rama. Trabaja en una rama local `chore/<tema>`, con commits atómicos y verificación
+real. No crees `PLAN.md` ni `HANDOFF.md`. Si el alcance crece, detente y propone un slug. No publiques
+sin autorización.
+```
+
 ## Revisar un lote
 
 ```text

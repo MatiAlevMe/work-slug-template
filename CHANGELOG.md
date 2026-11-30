@@ -3,6 +3,13 @@
 Registra cambios publicados o pendientes de publicación. No es un tablero de trabajo: el estado vive
 en el handoff del slug activo y lo histórico en este archivo.
 
+## Publicado — 2026-11-30
+
+### Added
+
+- `docs/templates/SESSION-START.md`: prompt para trabajo puntual sin slug, con rama local, commits
+  atómicos, verificación real y límite para abrir un slug si el alcance crece.
+
 ## Publicado — 2026-11-24
 
 ### Added
