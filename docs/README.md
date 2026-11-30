@@ -9,6 +9,7 @@ escribe.
 | `ROADMAP.md` | Fases y trabajo futuro no comprometido | al planificar | al cerrar una fase |
 | `plans/` | Especificaciones aprobadas | al implementar | solo con autorización |
 | `work/` | `<slug>/PLAN.md` y `<slug>/HANDOFF.md` obligatorios; el resto es opcional | solo la tarea activa | cada sesión |
+| [`work/agent-tooling-research/`](work/agent-tooling-research/) | Investigación de herramientas de IA y compatibilidad con OpenCode; plan, handoff, matriz y trials | al evaluar herramientas | cada sesión |
 | `templates/` | Plantillas de PLAN, HANDOFF, SESSION-START y REQ | al crear un documento | rara vez |
 | `archive/` | Trabajo cerrado o diferido, congelado | solo para consultar antecedentes | nunca |
 | `guides/` | Procedimientos de desarrollo, operación o uso | al ejecutar un procedimiento | cuando cambia el procedimiento |
@@ -70,6 +71,7 @@ retira del backlog.
 |---|---|
 | Entender qué hace el proyecto | `PROJECT_CONTEXT.md` |
 | Retomar el trabajo activo | `work/<slug>/HANDOFF.md` |
+| Revisar la investigación de herramientas | `work/agent-tooling-research/RESEARCH.md` |
 | Ver fases futuras | `ROADMAP.md` |
 | Crear un documento nuevo | `templates/PLAN.md` o `templates/HANDOFF.md` |
 | Consultar una especificación aprobada | `plans/` |
