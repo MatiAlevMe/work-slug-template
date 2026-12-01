@@ -11,6 +11,7 @@ en el handoff del slug activo y lo histórico en este archivo.
   ni rutas locales.
 - `AGENTS.md` y `ADOPTING.md`: la identidad local exige noreply de GitHub en públicos y privados.
 - `docs/templates/SESSION-START.md`: aclarado el modelo de un slug por repositorio y sesión.
+- Integrado en `main` local; sin push.
 
 ### Pending
 
