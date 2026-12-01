@@ -2,7 +2,7 @@
 
 **Slug:** `agent-tooling-research` · **Actualizado:** `2026-12-01` · **Sesión:** auditoría y correcciones · **Modo:** documentación
 
-**Rama / base:** `main` local (integrada desde `docs/agent-tooling-research`) · **Repos/remotos:** `work-slug-template` local · **Puerta de aprobación:** instalar/probar herramientas y cambiar configuración
+**Rama / base:** `main` publicada en `origin/main` (integrada desde `docs/agent-tooling-research`) · **Repos/remotos:** `work-slug-template` · **Puerta de aprobación:** instalar/probar herramientas y cambiar configuración
 
 ## Objetivo
 
@@ -23,8 +23,8 @@ compatibilidad con OpenCode. No se instala ni se prueba nada en esta fase. Ver `
 | P4 · Trial | Protocolo | Sin ejecutar |
 | P5 · Salida durable | Pendiente | `guides/` y `knowledge/` al cerrar |
 
-- Git: integrado en `main` local desde `docs/agent-tooling-research`; sin push. El repo es público,
-  pero `main` no se publica hasta que el research esté aprobado.
+- Git: publicado en `origin/main`; rama local `docs/agent-tooling-research` eliminada. El research
+  ya está sanitizado en el repo público.
 - Repos externos: ninguno clonado ni instalado.
 - Build, pruebas o artefactos: no ejecutado; este slug es documental.
 - Aprobación: instalar, probar o cambiar configuración requiere autorización explícita.
