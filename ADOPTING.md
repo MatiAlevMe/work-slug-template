@@ -23,10 +23,8 @@ git config --local --get user.email
 
 Política de identidad:
 
-- **Repos públicos:** commits con `<GITHUB_NOREPLY>`. No commitear el email personal ni un `.mailmap`
-  con emails personales.
-- **Repos privados:** `<GITHUB_NOREPLY>` por defecto; el email personal solo si el proyecto lo necesita
-  y el repositorio seguirá privado.
+- **Repos públicos y privados:** commits con `<GITHUB_NOREPLY>`. No commitear el email personal ni un
+  `.mailmap` con emails personales.
 - Verificar `git config --local --get user.email` antes del primer commit.
 - Antes de cambiar un repositorio de privado a público, revisar autores, committers y blobs del
   historial. Un repositorio privado no es control de acceso: Git conserva lo que se publicó.
@@ -47,7 +45,7 @@ Política de identidad:
 | `<BUILD_COMMAND>` | Comando para build o empaquetado. |
 | `<SENSITIVE_DATA>` | Datos que el proyecto no debe publicar. |
 | `<GIT_USER_NAME>` | Nombre para los commits locales. |
-| `<GITHUB_NOREPLY>` | Noreply de GitHub con forma `id+usuario@users.noreply.github.com`; obligatorio en repos públicos. |
+| `<GITHUB_NOREPLY>` | Noreply de GitHub con forma `id+usuario@users.noreply.github.com`; obligatorio en repos públicos y privados. |
 | `<SLUG>` | Identificador ASCII del work slug. |
 | `<DATE>` | Fecha de la sesión o del documento. |
 | `<BRANCH>` | Rama de trabajo. |

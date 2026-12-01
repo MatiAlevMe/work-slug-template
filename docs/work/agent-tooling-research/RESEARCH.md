@@ -69,7 +69,8 @@ Referencias: https://opencode.ai/docs/skills y https://opencode.ai/docs/mcp-serv
   «render → mirar → corregir». Útil para reportes, QA de documentos y automatización de Excel.
 - **OpenCode:** MCP integrado; `officecli mcp opencode` registra el servidor. También instala un skill.
 - **Riesgo:** binario de terceros; documentos confidenciales; validar que no salgan de la máquina.
-- **Trial:** copia de un Excel/Word sintético; medir fidelidad y tiempo; no usar documentación de EVA.
+- **Trial:** copia de un Excel/Word sintético; medir fidelidad y tiempo; no usar documentación
+  confidencial de un empleador o cliente.
 
 ### Hypit
 

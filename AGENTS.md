@@ -138,8 +138,8 @@ handoff.
   directorio.
 - Commits: `tipo(scope): descripción` en español, atómicos.
 - Identidad local: configurar `user.name` y `user.email` en el repositorio; no cambiar la global.
-  Públicos con `<GITHUB_NOREPLY>`; privados con `<GITHUB_NOREPLY>` por defecto y email personal solo si
-  se necesita. Verificar con `git config --local --get user.email`.
+  Usar `<GITHUB_NOREPLY>` en públicos y privados; no usar correo personal en commits. Verificar con
+  `git config --local --get user.email`.
 - Push: solo con aprobación explícita.
 - Historial: no reescribir, hacer force-push ni cambiar la identidad sin backup verificado y
   autorización explícita.

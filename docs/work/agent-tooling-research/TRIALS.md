@@ -6,8 +6,9 @@
 
 ## Reglas
 
-- Carpeta o repo aislado; nunca dentro de `guia-laboral`, `planning` o un repo de trabajo.
-- Datos sintéticos, públicos o anonimizados; nada de EVA, CV real, banco o clientes.
+- Carpeta o repo aislado; nunca dentro de un repositorio de trabajo, un repo privado del usuario o una
+  carpeta con datos reales.
+- Datos sintéticos, públicos o anonimizados; nada de datos de empleadores, CV real, banco o clientes.
 - Cuentas secundarias y permisos mínimos; no usar la cuenta principal de LinkedIn, GitHub o banco.
 - Secretos en variables de entorno o gestor; nunca en el repo ni en capturas.
 - Presupuesto de tiempo y tokens declarado antes de empezar.

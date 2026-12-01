@@ -1,6 +1,6 @@
 # HANDOFF — agent-tooling-research
 
-**Slug:** `agent-tooling-research` · **Actualizado:** `2026-11-30 18:00` · **Sesión:** documentación · **Modo:** documentación
+**Slug:** `agent-tooling-research` · **Actualizado:** `2026-12-01` · **Sesión:** auditoría y correcciones · **Modo:** documentación
 
 **Rama / base:** `docs/agent-tooling-research` / `main` · **Repos/remotos:** `work-slug-template` local · **Puerta de aprobación:** instalar/probar herramientas y cambiar configuración
 
@@ -12,17 +12,19 @@ compatibilidad con OpenCode. No se instala ni se prueba nada en esta fase. Ver `
 ## Estado actual
 
 - Fase y tarea del plan: P1–P4 documentadas; P5 preparada.
+- El research está sanitizado: no contiene nombres de repos privados, empleadores ni rutas locales.
 - Estado por fase:
 
 | Fase | Estado | Nota |
 |---|---|---|
-| P1 · Repos y licencias | Documentado | Fecha de corte 2026-11-30 |
+| P1 · Repos y licencias | Documentado y verificado | Fecha de corte 2026-11-30; API de GitHub contrastada |
 | P2 · OpenCode | Documentado | Skills, MCP, CLI y plataforma externa |
 | P3 · Riesgo/costo | Documentado | Matriz y notas por herramienta |
 | P4 · Trial | Protocolo | Sin ejecutar |
 | P5 · Salida durable | Pendiente | `guides/` y `knowledge/` al cerrar |
 
-- Git: rama `docs/agent-tooling-research`; commits locales; sin push.
+- Git: rama `docs/agent-tooling-research`; commits locales; sin push. El repo es público, pero esta
+  rama no se publica hasta que el research esté aprobado.
 - Repos externos: ninguno clonado ni instalado.
 - Build, pruebas o artefactos: no ejecutado; este slug es documental.
 - Aprobación: instalar, probar o cambiar configuración requiere autorización explícita.
@@ -30,21 +32,23 @@ compatibilidad con OpenCode. No se instala ni se prueba nada en esta fase. Ver `
 ## Completado en esta sesión
 
 - `PLAN.md`, `RESEARCH.md` y `TRIALS.md`.
-- Matriz de siete herramientas con licencia, stars, integración y riesgo.
+- Matriz de siete herramientas con licencia, stars, integración y riesgo; la API de GitHub confirma
+  que los siete repos existen y que stars/licencias coinciden con la fecha de corte.
 - Recomendación inicial: OfficeCLI primero; career-ops como benchmark; Agent-Reach con cuenta
   secundaria; AI Website Cloner y Strix solo con autorización; Paperclip e Hypit diferidos.
 - Protocolo de trial aislado, sin secretos ni datos personales.
+- Research sanitizado para el template público: se retiraron nombres de repos privados y empleadores.
 
 ## Verificación real
 
 | Verificación | Resultado |
 |---|---|
-| lectura/contraste con Git | Rama creada desde `main`; árbol limpio antes de escribir |
-| fuentes | Repos y README consultados vía GitHub; fecha de corte registrada |
+| lectura/contraste con Git | Rama `docs/agent-tooling-research`; árbol limpio antes de escribir |
+| fuentes | Repos y README consultados vía GitHub; stars y licencias contrastadas por API |
 | tablas Markdown | Revisadas en los documentos del slug |
 | build/pruebas principales | No ejecutado: cambio documental |
-| verificaciones adicionales | Sin claves, rutas locales ni datos personales |
-| `git diff --check` | OK en los archivos nuevos; sin errores |
+| verificaciones adicionales | Sin claves, rutas locales, datos personales ni nombres de repos privados |
+| `git diff --check` | OK en los archivos modificados |
 
 **No verificado:** instalación real, comportamiento en Windows, consumo de tokens, licencia de Hypit
 en detalle, calidad de resultados y compatibilidad exacta de cada skill con la versión local de
@@ -66,15 +70,17 @@ OpenCode. Todo eso requiere trial.
 | Presupuesto de trial | 1–2 h y $0; 1 semana; sin límite | Pendiente |
 | Superficie de integración | Skill; MCP; CLI | Pendiente |
 | Salida durable | `guides/` + `knowledge/`; solo `knowledge/`; archivar sin guía | Pendiente |
+| Research sanitizado | Sin repos privados ni empleadores | Decidido |
 
 ## Siguiente acción
 
 `[manual: usuario]` — Revisar `RESEARCH.md` y aprobar la lista de trials y el presupuesto. Confirmar
-que se usarán cuentas secundarias y que no se probará nada contra sistemas de terceros.
+que se usarán cuentas secundarias y que no se probará nada contra sistemas de terceros. Evidencia:
+decisión registrada en este handoff.
 
 `[agente]` — Ejecutar el primer trial aprobado en una carpeta aislada, sin secretos en el repo,
 registrar resultados en `TRIALS.md` y proponer la integración con OpenCode. No cambiar la configuración
-global sin aprobación.
+global ni publicar la rama sin aprobación.
 
 Los dos bloques deben coincidir con el prompt de continuación.
 
@@ -93,8 +99,9 @@ Estamos en BUILD mode y continuamos `agent-tooling-research` en docs/work/agent-
 Lee AGENTS.md, docs/README.md, docs/PROJECT_CONTEXT.md, PLAN.md, HANDOFF.md, RESEARCH.md y TRIALS.md.
 Revisa git status y la rama.
 
-Acción manual: aprueba la herramienta y el presupuesto del primer trial; si no está hecho, detente.
+Acción manual: aprueba la herramienta, el presupuesto y las cuentas secundarias del primer trial; si
+no está hecho, detente.
 Acción de agente: ejecuta el trial aprobado en una carpeta aislada, sin secretos ni datos personales,
 registra resultados reales en TRIALS.md y propone la integración con OpenCode. No cambies la
-configuración global ni instales nada fuera del alcance sin aprobación explícita.
+configuración global, no publiques la rama ni instales nada fuera del alcance sin aprobación explícita.
 ```

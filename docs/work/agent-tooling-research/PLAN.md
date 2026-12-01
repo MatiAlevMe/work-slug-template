@@ -22,6 +22,8 @@ su compatibilidad real con OpenCode, clasificar su riesgo/costo/valor y dejar un
 - Riesgos de privacidad, seguridad, licencia y dependencia.
 - Protocolo de trial aislado y criterios de adopción.
 - Recomendación inicial y próximos pasos.
+- Research genérico: sin nombres de repos privados, empleadores, rutas locales ni configuración
+  personal, porque el repo es público.
 
 **Fuera:**
 
@@ -70,7 +72,8 @@ su compatibilidad real con OpenCode, clasificar su riesgo/costo/valor y dejar un
 - **Qué:** clasificar privacidad, seguridad, licencia, dependencia, costo y valor.
 - **Cómo:** `RESEARCH.md`, tabla de riesgos.
 - **Criterio de aceptación:** ninguna herramienta se recomienda sin riesgo y costo declarados.
-- **Verificación:** revisión cruzada con la licencia y la documentación oficial.
+- **Verificación:** revisión cruzada con la licencia y la documentación oficial; sin nombres de repos
+  privados ni empleadores en el texto público.
 
 ### P4 · Protocolo de trial
 

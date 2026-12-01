@@ -31,8 +31,9 @@ Lee AGENTS.md, docs/README.md, docs/PROJECT_CONTEXT.md, docs/ROADMAP.md y el bac
 No implementes nada ni modifiques archivos todavía.
 
 1. Clasifica cada requerimiento por repositorio, dominio, tipo, urgencia, sensibilidad y dependencias.
-2. Propón un slug primario y, si hace falta, slugs secundarios por repositorio. Solo el primario queda
-   activo con HANDOFF; los demás se capturan como dependencias o en un REQUIREMENTS.md del slug primario.
+2. Propón un slug por repositorio afectado. En una misma sesión y repositorio solo uno queda activo con
+   HANDOFF; los demás se capturan como dependencias o en un REQUIREMENTS.md del slug primario. Cada
+   repositorio puede tener su propio HANDOFF cuando se trabaje en una sesión distinta.
 3. Para cada slug, define objetivo, alcance, fuera de alcance, tareas verificables, criterios de
    aceptación, riesgos y puertas de aprobación.
 4. Detecta decisiones con más de un camino y pregúntalas con question, una por decisión.

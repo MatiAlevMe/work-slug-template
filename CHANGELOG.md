@@ -3,6 +3,20 @@
 Registra cambios publicados o pendientes de publicación. No es un tablero de trabajo: el estado vive
 en el handoff del slug activo y lo histórico en este archivo.
 
+## Pendiente de publicación — 2026-12-01
+
+### Changed
+
+- `docs/work/agent-tooling-research/`: research sanitizado; sin nombres de repos privados, empleadores
+  ni rutas locales.
+- `AGENTS.md` y `ADOPTING.md`: la identidad local exige noreply de GitHub en públicos y privados.
+- `docs/templates/SESSION-START.md`: aclarado el modelo de un slug por repositorio y sesión.
+
+### Pending
+
+- Aprobación de trials y presupuesto.
+- Publicación de la rama y extracción de la guía durable al cerrar el slug.
+
 ## Publicado — 2026-11-30
 
 ### Added
