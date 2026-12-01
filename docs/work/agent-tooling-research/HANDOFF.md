@@ -1,102 +1,113 @@
 # HANDOFF — agent-tooling-research
 
-**Slug:** `agent-tooling-research` · **Actualizado:** `2026-12-01` · **Sesión:** auditoría y correcciones · **Modo:** documentación
+**Slug:** `agent-tooling-research` · **Actualizado:** `2026-12-01` · **Sesión:** ampliación de research y diseño de workflow · **Modo:** build
 
-**Rama / base:** `main` publicada en `origin/main` (integrada desde `docs/agent-tooling-research`) · **Repos/remotos:** `work-slug-template` · **Puerta de aprobación:** instalar/probar herramientas y cambiar configuración
+**Rama / base:** `docs/agent-tooling-research` local, sin publicar; base `main` en `origin/main` · **Repos/remotos:** `work-slug-template` · **Puerta de aprobación:** instalar/probar herramientas, cambiar configuración y publicar
 
 ## Objetivo
 
-Dejar documentada la evaluación de siete herramientas de IA para desarrollo agentico y su
-compatibilidad con OpenCode. No se instala ni se prueba nada en esta fase. Ver `PLAN.md`.
+Dejar documentada la evaluación de siete utilidades y tres capas de orquestación para desarrollo
+agentico, con su compatibilidad con OpenCode, el diseño del workflow multi-agente y un protocolo de
+trial. No se instala ni se prueba nada sin aprobación. Ver `PLAN.md`.
 
 ## Estado actual
 
-- Fase y tarea del plan: P1–P4 documentadas; P5 preparada.
-- El research está sanitizado: no contiene nombres de repos privados, empleadores ni rutas locales.
+- Fase y tarea del plan: P1–P5 documentadas; P6 pendiente.
+- El research está sanitizado: sin nombres de repos privados, empleadores ni rutas locales.
 - Estado por fase:
 
 | Fase | Estado | Nota |
 |---|---|---|
-| P1 · Repos y licencias | Documentado y verificado | Fecha de corte 2026-11-30; API de GitHub contrastada |
-| P2 · OpenCode | Documentado | Skills, MCP, CLI y plataforma externa |
-| P3 · Riesgo/costo | Documentado | Matriz y notas por herramienta |
-| P4 · Trial | Protocolo | Sin ejecutar |
-| P5 · Salida durable | Pendiente | `guides/` y `knowledge/` al cerrar |
+| P1 · Repos y licencias | Documentado y verificado | Fecha de corte 2026-12-01; API de GitHub contrastada para las diez |
+| P2 · OpenCode | Documentado | Skills, MCP, CLI, plugin, ACP y subagentes |
+| P3 · Riesgo/costo | Documentado | Matriz de utilidades y tabla aparte de capas |
+| P4 · Trial | Protocolo | Sin ejecutar; gates extra para capas |
+| P5 · Workflow | Documentado | `WORKFLOW.md` con preguntas, hipótesis y criterios |
+| P6 · Salida durable | Pendiente | `guides/` y `knowledge/` al cerrar |
 
-- Git: publicado en `origin/main`; rama local `docs/agent-tooling-research` eliminada. El research
-  ya está sanitizado en el repo público.
+- Git: rama local nueva `docs/agent-tooling-research`; nada publicado.
 - Repos externos: ninguno clonado ni instalado.
 - Build, pruebas o artefactos: no ejecutado; este slug es documental.
-- Aprobación: instalar, probar o cambiar configuración requiere autorización explícita.
+- Aprobación: el primer trial sigue **sin aprobar**.
+
+## Decisiones tomadas por el usuario en esta sesión
+
+| Decisión | Resultado |
+|---|---|
+| Rol de las tres herramientas | Capa de orquestación aparte, no utilidades de la matriz |
+| Workflow objetivo | OpenCode local con worktrees y subagentes |
+| Modo y modelo | Seguir en build con el modelo actual |
+| Documentación | `RESEARCH.md` ampliado y `WORKFLOW.md` nuevo |
 
 ## Completado en esta sesión
 
-- `PLAN.md`, `RESEARCH.md` y `TRIALS.md`.
-- Matriz de siete herramientas con licencia, stars, integración y riesgo; la API de GitHub confirma
-  que los siete repos existen y que stars/licencias coinciden con la fecha de corte.
-- Recomendación inicial: OfficeCLI primero; career-ops como benchmark; Agent-Reach con cuenta
-  secundaria; AI Website Cloner y Strix solo con autorización; Paperclip e Hypit diferidos.
-- Protocolo de trial aislado, sin secretos ni datos personales.
-- Research sanitizado para el template público: se retiraron nombres de repos privados y empleadores.
+- `RESEARCH.md`: sección de capa de orquestación con Gentle AI, Hermes Agent y OpenClaw; integración
+  verificada (configurador nativo, ACP y plugin oficial de OpenCode); riesgos y recomendación.
+- `WORKFLOW.md`: flujo objetivo, siete preguntas para Gentle AI, seis para Hermes y seis para OpenClaw,
+  cinco hipótesis falsables, scorecard y cuatro experimentos propuestos.
+- `PLAN.md`: alcance de diez herramientas, P5 de workflow y P6 de salida durable.
+- `TRIALS.md`: trials 8–10, reglas para capas y presupuesto propuesto.
+- `docs/README.md`: la fila del slug menciona el diseño de workflow.
 
 ## Verificación real
 
 | Verificación | Resultado |
 |---|---|
-| lectura/contraste con Git | Rama `docs/agent-tooling-research`; árbol limpio antes de escribir |
-| fuentes | Repos y README consultados vía GitHub; stars y licencias contrastadas por API |
+| lectura/contraste con Git | `main` limpia; rama `docs/agent-tooling-research` creada desde `main` |
+| fuentes | README y docs de los tres repos; API de GitHub para stars, licencia y último push |
+| datos de la matriz | 9.7k / 267.5k / 395.5k stars; las tres MIT; fecha 2026-12-01 |
+| integración OpenCode | `opencode acp` documentado; plugin `@openclaw/opencode-provider` documentado |
 | tablas Markdown | Revisadas en los documentos del slug |
-| build/pruebas principales | No ejecutado: cambio documental |
-| verificaciones adicionales | Sin claves, rutas locales, datos personales ni nombres de repos privados |
-| `git diff --check` | OK en los archivos modificados |
+| límites de tamaño | `PLAN.md` ≤300 y `HANDOFF.md` ≤175 líneas |
+| `git diff --check` | OK |
+| build/pruebas | No ejecutado: cambio documental |
 
-**No verificado:** instalación real, comportamiento en Windows, consumo de tokens, licencia de Hypit
-en detalle, calidad de resultados y compatibilidad exacta de cada skill con la versión local de
-OpenCode. Todo eso requiere trial.
+**No verificado:** instalación real, comportamiento en Windows de Gentle AI (requiere Go 1.25.10+),
+consumo de tokens, calidad de resultados, telemetría de Gentle AI y compatibilidad exacta con la
+versión local de OpenCode. Todo eso requiere trial.
 
 ## Problemas conocidos y bloqueos
 
-- No se ejecutaron trials; las recomendaciones son preliminares.
-- La licencia de Hypit es custom; revisar antes de cualquier uso.
-- Agent-Reach copia sesiones del navegador; requiere cuenta secundaria y datos públicos.
-- Strix y AI Website Cloner tienen riesgo legal/ético; solo activos propios o autorizados.
-- Paperclip es una plataforma completa, no una herramienta pequeña; evaluar después.
+- No se ejecutaron trials; las recomendaciones son documentales.
+- Gentle AI reescribe configuración del agente y en Windows exige un runtime Go.
+- Hermes no tiene adaptador nativo de OpenCode; su integración exige pegamento.
+- OpenClaw da acceso amplio al sistema y su valor depende de trabajar fuera del teclado.
+- La licencia de Hypit sigue pendiente de revisión detallada.
 
-## Decisiones para el usuario
+## Decisiones pendientes
 
 | Decisión | Opciones (recomendada primero) | Estado |
 |---|---|---|
-| Primera herramienta a probar | OfficeCLI; career-ops; Agent-Reach | Pendiente |
-| Presupuesto de trial | 1–2 h y $0; 1 semana; sin límite | Pendiente |
-| Superficie de integración | Skill; MCP; CLI | Pendiente |
-| Salida durable | `guides/` + `knowledge/`; solo `knowledge/`; archivar sin guía | Pendiente |
-| Research sanitizado | Sin repos privados ni empleadores | Decidido |
+| Primer trial | Gentle AI en workspace; OfficeCLI; Hermes | Pendiente |
+| Presupuesto | 90 min y $0; 1 semana; sin límite | Pendiente |
+| Cuentas | Cuenta secundaria y datos sintéticos; cuenta principal | Pendiente |
+| Capas a probar | Solo Gentle AI; Gentle AI + OpenClaw; las tres | Pendiente |
 
 ## Siguiente acción
 
-`[manual: usuario]` — Revisar `RESEARCH.md` y aprobar la lista de trials y el presupuesto. Confirmar
-que se usarán cuentas secundarias y que no se probará nada contra sistemas de terceros. Evidencia:
-decisión registrada en este handoff.
+`[manual: usuario]` — Aprobar el primer trial: herramienta (recomendado Gentle AI en alcance
+workspace), presupuesto de 90 min y $0, cuentas secundarias y datos sintéticos. Si se rechaza instalar
+Go, aprobar OfficeCLI como alternativa. Evidencia: decisión registrada en este handoff.
 
-`[agente]` — Ejecutar el primer trial aprobado en una carpeta aislada, sin secretos en el repo,
-registrar resultados en `TRIALS.md` y proponer la integración con OpenCode. No cambiar la configuración
-global ni publicar la rama sin aprobación.
+`[agente]` — Ejecutar el trial aprobado en una carpeta aislada, sin secretos ni datos personales,
+registrar resultados reales en `TRIALS.md` y proponer la integración con OpenCode. No cambiar la
+configuración global, no publicar la rama ni instalar nada fuera del alcance sin aprobación explícita.
 
 Los dos bloques deben coincidir con el prompt de continuación.
 
 ## Criterios de aceptación pendientes
 
-- [ ] Lista de trials aprobada.
-- [ ] Primer trial ejecutado con presupuesto y criterios.
-- [ ] Resultado documentado con evidencia real.
-- [ ] Recomendación de integración (skill/MCP/CLI) y rollback.
+- [ ] Primer trial aprobado con herramienta, presupuesto y cuentas.
+- [ ] Trial ejecutado en aislamiento y con rollback probado.
+- [ ] Resultado documentado con evidencia real en `TRIALS.md`.
+- [ ] Recomendación de integración (skill/MCP/ACP/plugin) y rollback.
 - [ ] Guía durable extraída y slug archivado.
 
 ## Prompt de continuación
 
 ```text
 Estamos en BUILD mode y continuamos `agent-tooling-research` en docs/work/agent-tooling-research/.
-Lee AGENTS.md, docs/README.md, docs/PROJECT_CONTEXT.md, PLAN.md, HANDOFF.md, RESEARCH.md y TRIALS.md.
+Lee AGENTS.md, docs/README.md, docs/PROJECT_CONTEXT.md, PLAN.md, HANDOFF.md, RESEARCH.md, WORKFLOW.md y TRIALS.md.
 Revisa git status y la rama.
 
 Acción manual: aprueba la herramienta, el presupuesto y las cuentas secundarias del primer trial; si
