@@ -2,7 +2,10 @@
 
 > **No se ejecutó ningún trial.** Este documento define cómo probar sin contaminar el entorno, sin
 > filtrar datos y con criterios de éxito/rollback. Se completa con resultados reales en una sesión
-> posterior, con aprobación explícita.
+> posterior, con aprobación explícita de herramienta, presupuesto y cuentas.
+>
+> Cubre las siete utilidades y las tres capas de orquestación. Una capa exige gates extra: backup de
+> configuración, alcance workspace, gateway apagado y rollback probado.
 
 ## Reglas
 
@@ -14,6 +17,13 @@
 - Presupuesto de tiempo y tokens declarado antes de empezar.
 - Rollback definido: desinstalar, borrar carpeta, revocar token, restaurar config.
 - Registrar resultado real, no lo que se esperaba.
+
+Reglas adicionales para capas de orquestación:
+
+- Nunca configurar en global lo que se puede probar en workspace.
+- Snapshot de la configuración del agente antes de cualquier escritura y `diff` después.
+- Un gateway o servicio permanente se apaga al terminar el trial; no se deja corriendo.
+- Nada de claves de pago ni cuentas principales: modelo local o gratuito, o se difiere.
 
 ## Trial 0 — baseline
 
@@ -57,6 +67,13 @@ Decisión: adoptar / repetir / descartar / diferir
 | 5 | Strix | Escanear una app local | Hallazgos válidos y reproducibles | Autorización escrita; local |
 | 6 | Paperclip | Evaluar instalación y un agente | Flujo entendido | Diferir hasta tener volumen |
 | 7 | Hypit | Evaluar dependencias y licencia | Decisión documentada | Diferir; no es core |
+| 8 | Gentle AI | Repo sintético, `--scope=workspace`, `doctor` y `sync --dry-run`; medir qué escribe y si revierte | Config aplicada sin romper `AGENTS.md` y rollback limpio | Backup, diff y alcance workspace; sin global |
+| 9 | Hermes Agent | Perfil aislado, una sesión, sin gateway ni canales | Se entiende qué aporta frente a subagentes de OpenCode | Modelo local/gratuito; borrar perfil al terminar |
+| 10 | OpenClaw | Conectar un OpenCode de prueba y reanudar una sesión por ACP | La sesión continúa con contexto correcto | Cuenta secundaria, allowlist, gateway local y apagado |
+
+Presupuesto propuesto para el primer trial de la capa (Gentle AI): **90 minutos, $0** de API, sin
+claves, en un repo sintético. Alternativa de bajo riesgo si se rechaza instalar Go: **trial 1
+(OfficeCLI)**, que no toca la configuración del agente.
 
 ## Integración con OpenCode
 
@@ -67,8 +84,11 @@ Decisión: adoptar / repetir / descartar / diferir
 | MCP local | `opencode mcp add <nombre> -- <comando>` | `opencode mcp list` muestra connected |
 | CLI | Ejecutar el binario desde el shell | Salida parseable y errores claros |
 | Plugin | Solo si existe API de plugin | No forzar; documentar si no aplica |
+| ACP | Arrancar `opencode acp` desde un cliente ACP (no en terminal suelta) | El cliente lista sesiones y completa un turno |
+| Configurador | `sync --dry-run` y `doctor` antes de aplicar | Diff acotado, backup presente y rollback probado |
 
-Referencias: https://opencode.ai/docs/skills y https://opencode.ai/docs/mcp-servers.
+Referencias: https://opencode.ai/docs/skills, https://opencode.ai/docs/mcp-servers y
+https://opencode.ai/docs/acp/.
 
 ## Checklist de seguridad
 
@@ -78,6 +98,8 @@ Referencias: https://opencode.ai/docs/skills y https://opencode.ai/docs/mcp-serv
 - [ ] No se escanean sistemas de terceros sin autorización escrita.
 - [ ] No se publican clones de sitios de terceros.
 - [ ] Los secretos están en variables de entorno.
+- [ ] La configuración del agente tiene snapshot y rollback probado.
+- [ ] El gateway o servicio permanente queda apagado al terminar.
 - [ ] El trial se puede desinstalar y borrar por completo.
 - [ ] El resultado no se commitea con rutas locales, tokens ni capturas sensibles.
 
@@ -89,6 +111,7 @@ Referencias: https://opencode.ai/docs/skills y https://opencode.ai/docs/mcp-serv
 
 ## Pendiente
 
-- Aprobación de la lista de trials y del presupuesto.
+- Aprobación de la herramienta, el presupuesto y las cuentas del primer trial.
 - Ejecución del primer trial aislado.
+- Decidir si se prueba alguna capa de orquestación o se difiere.
 - Extracción de la guía durable al cerrar el slug.

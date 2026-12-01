@@ -9,7 +9,7 @@ escribe.
 | `ROADMAP.md` | Fases y trabajo futuro no comprometido | al planificar | al cerrar una fase |
 | `plans/` | Especificaciones aprobadas | al implementar | solo con autorización |
 | `work/` | `<slug>/PLAN.md` y `<slug>/HANDOFF.md` obligatorios; el resto es opcional | solo la tarea activa | cada sesión |
-| [`work/agent-tooling-research/`](work/agent-tooling-research/) | Investigación de herramientas de IA y compatibilidad con OpenCode; plan, handoff, matriz y trials | al evaluar herramientas | cada sesión |
+| [`work/agent-tooling-research/`](work/agent-tooling-research/) | Investigación de herramientas de IA y compatibilidad con OpenCode; plan, handoff, matriz, diseño de workflow y trials | al evaluar herramientas | cada sesión |
 | `templates/` | Plantillas de PLAN, HANDOFF, SESSION-START y REQ | al crear un documento | rara vez |
 | `archive/` | Trabajo cerrado o diferido, congelado | solo para consultar antecedentes | nunca |
 | `guides/` | Procedimientos de desarrollo, operación o uso | al ejecutar un procedimiento | cuando cambia el procedimiento |
