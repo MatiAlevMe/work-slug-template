@@ -122,7 +122,9 @@ usar la herramienta de preguntas del entorno —`question` en OpenCode— antes 
 - una pregunta por decisión, con opciones cortas y una `description` que explique qué implica cada
   una;
 - la opción recomendada primero, con «(Recommended)» al final de la etiqueta;
-- si la decisión bloquea una escritura, un borrado o una publicación, detenerse hasta la respuesta.
+- si la decisión bloquea una escritura, un borrado o una publicación, abrir la pregunta en la misma
+  sesión y esperar la respuesta antes de actuar; el handoff registra el resultado, no una pregunta
+  abierta, y si no hay respuesta se deja como pendiente explícito.
 
 No usarla para confirmaciones triviales ni para datos que ya están en el repositorio o en el
 handoff.
