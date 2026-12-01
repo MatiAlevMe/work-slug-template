@@ -2,7 +2,7 @@
 
 **Slug:** `agent-tooling-research` · **Actualizado:** `2026-12-01` · **Sesión:** ampliación de research y diseño de workflow · **Modo:** build
 
-**Rama / base:** `docs/agent-tooling-research` local, sin publicar; base `main` en `origin/main` · **Repos/remotos:** `work-slug-template` · **Puerta de aprobación:** instalar/probar herramientas, cambiar configuración y publicar
+**Rama / base:** `main` integrada y publicada en `origin/main` · **Repos/remotos:** `work-slug-template` · **Puerta de aprobación:** instalar/probar herramientas y cambiar configuración
 
 ## Objetivo
 
@@ -25,7 +25,8 @@ trial. No se instala ni se prueba nada sin aprobación. Ver `PLAN.md`.
 | P5 · Workflow | Documentado | `WORKFLOW.md` con preguntas, hipótesis y criterios |
 | P6 · Salida durable | Pendiente | `guides/` y `knowledge/` al cerrar |
 
-- Git: rama local nueva `docs/agent-tooling-research`; nada publicado.
+- Git: rama `docs/agent-tooling-research` integrada en `main` y publicada en `origin/main`; rama local
+  eliminada.
 - Repos externos: ninguno clonado ni instalado.
 - Build, pruebas o artefactos: no ejecutado; este slug es documental.
 - Pendiente inmediato: aprobar el primer trial.
@@ -62,6 +63,8 @@ Ninguna. No hay obligaciones con fecha en este slug.
 | Verificación | Resultado |
 |---|---|
 | lectura/contraste con Git | `main` limpia; rama `docs/agent-tooling-research` creada desde `main` |
+| integración | Fast-forward de la rama a `main`; verificación final antes de publicar |
+| publicación | `git push origin main` OK (`cd10f87..eb7416b`) |
 | fuentes | README y docs de los tres repos; API de GitHub para stars, licencia y último push |
 | datos de la matriz | 9.7k / 267.5k / 395.5k stars; las tres MIT; fecha 2026-12-01 |
 | integración OpenCode | `opencode acp` documentado; plugin `@openclaw/opencode-provider` documentado |
