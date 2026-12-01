@@ -28,7 +28,13 @@ trial. No se instala ni se prueba nada sin aprobación. Ver `PLAN.md`.
 - Git: rama local nueva `docs/agent-tooling-research`; nada publicado.
 - Repos externos: ninguno clonado ni instalado.
 - Build, pruebas o artefactos: no ejecutado; este slug es documental.
+- Pendiente inmediato: aprobar el primer trial.
+- Pendiente de autorización: instalar, probar, cambiar configuración o publicar.
 - Aprobación: el primer trial sigue **sin aprobar**.
+
+### Deudas con fecha
+
+Ninguna. No hay obligaciones con fecha en este slug.
 
 ## Decisiones tomadas por el usuario en esta sesión
 
@@ -48,6 +54,8 @@ trial. No se instala ni se prueba nada sin aprobación. Ver `PLAN.md`.
 - `PLAN.md`: alcance de diez herramientas, P5 de workflow y P6 de salida durable.
 - `TRIALS.md`: trials 8–10, reglas para capas y presupuesto propuesto.
 - `docs/README.md`: la fila del slug menciona el diseño de workflow.
+
+**No se tocó:** configuración de OpenCode, herramientas externas, remoto ni historial.
 
 ## Verificación real
 
@@ -83,13 +91,19 @@ versión local de OpenCode. Todo eso requiere trial.
 | Cuentas | Cuenta secundaria y datos sintéticos; cuenta principal | Pendiente |
 | Capas a probar | Solo Gentle AI; Gentle AI + OpenClaw; las tres | Pendiente |
 
+Al retomar, el agente pide estas decisiones con la herramienta `question` **antes de ejecutar**: una
+pregunta por decisión, recomendada primero, y se detiene hasta tener respuesta. No se asume ninguna
+aprobación por el texto del prompt.
+
 ## Siguiente acción
 
 `[manual: usuario]` — Aprobar el primer trial: herramienta (recomendado Gentle AI en alcance
 workspace), presupuesto de 90 min y $0, cuentas secundarias y datos sintéticos. Si se rechaza instalar
-Go, aprobar OfficeCLI como alternativa. Evidencia: decisión registrada en este handoff.
+Go, aprobar OfficeCLI como alternativa. Evidencia: respuestas dadas en la herramienta `question` y
+registradas en este handoff.
 
-`[agente]` — Ejecutar el trial aprobado en una carpeta aislada, sin secretos ni datos personales,
+`[agente]` — Si la aprobación no consta, abrir `question` para las cuatro decisiones pendientes y
+detenerse. Con aprobación, ejecutar el trial en una carpeta aislada, sin secretos ni datos personales,
 registrar resultados reales en `TRIALS.md` y proponer la integración con OpenCode. No cambiar la
 configuración global, no publicar la rama ni instalar nada fuera del alcance sin aprobación explícita.
 
@@ -112,7 +126,19 @@ Revisa git status y la rama.
 
 Acción manual: aprueba la herramienta, el presupuesto y las cuentas secundarias del primer trial; si
 no está hecho, detente.
-Acción de agente: ejecuta el trial aprobado en una carpeta aislada, sin secretos ni datos personales,
-registra resultados reales en TRIALS.md y propone la integración con OpenCode. No cambies la
-configuración global, no publiques la rama ni instales nada fuera del alcance sin aprobación explícita.
+Acción de agente: si la aprobación no consta, pide las decisiones pendientes con la herramienta
+`question` (una pregunta por decisión, recomendada primero) y detente. Con aprobación, ejecuta el trial
+en una carpeta aislada, sin secretos ni datos personales, registra resultados reales en TRIALS.md y
+propone la integración con OpenCode. No cambies la configuración global, no publiques la rama ni
+instales nada fuera del alcance sin aprobación explícita.
 ```
+
+## Referencias
+
+- Plan: `PLAN.md`
+- Research: `RESEARCH.md`
+- Workflow: `WORKFLOW.md`
+- Trials: `TRIALS.md`
+- Contexto: `docs/PROJECT_CONTEXT.md`
+- Roadmap: `docs/ROADMAP.md`
+- Reglas: `AGENTS.md`
