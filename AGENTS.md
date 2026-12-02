@@ -26,6 +26,7 @@ No inventar arquitectura, datos, métricas ni resultados. Si falta contexto, det
 | **Verificación real** | Distinguir lo ejecutado de lo asumido; no inventar resultados. |
 | **Preservar trabajo del usuario** | Investigar antes de borrar o sobrescribir archivos desconocidos. |
 | **Herramientas interactivas** | Si `gh` u otra herramienta queda esperando una passphrase, no intentes leer credenciales; pedile al usuario que la ejecute o que configure un token temporal. |
+| **Transporte Git** | Antes de diagnosticar SSH, verificá el transporte real con `git config --get core.sshcommand` y `git ls-remote origin`; `ssh -T` solo prueba OpenSSH y puede no ser el transporte que usa Git. Si `ls-remote` responde, el push funciona. |
 | **Documentación actualizada** | El cambio y su documentación van en el mismo commit cuando corresponda. |
 
 ## 2. Stack y comandos
