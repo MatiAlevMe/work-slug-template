@@ -3,6 +3,13 @@
 Registra cambios publicados o pendientes de publicación. No es un tablero de trabajo: el estado vive
 en el handoff del slug activo y lo histórico en este archivo.
 
+## Pendiente — 2026-12-02
+
+### Changed
+
+- `AGENTS.md`: regla para no leer credenciales cuando una herramienta interactiva espera una
+  passphrase; pedir al usuario que la ejecute o configure un token temporal.
+
 ## Publicado — 2026-12-01
 
 ### Changed
