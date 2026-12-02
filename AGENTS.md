@@ -25,6 +25,7 @@ No inventar arquitectura, datos, métricas ni resultados. Si falta contexto, det
 | **Archivos ≤ 1000 líneas** | Si un documento o script supera el límite, se justifica y se divide por responsabilidad. |
 | **Verificación real** | Distinguir lo ejecutado de lo asumido; no inventar resultados. |
 | **Preservar trabajo del usuario** | Investigar antes de borrar o sobrescribir archivos desconocidos. |
+| **Herramientas interactivas** | Si `gh` u otra herramienta queda esperando una passphrase, no intentes leer credenciales; pedile al usuario que la ejecute o que configure un token temporal. |
 | **Documentación actualizada** | El cambio y su documentación van en el mismo commit cuando corresponda. |
 
 ## 2. Stack y comandos
